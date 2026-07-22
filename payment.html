@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment - Unique Water 💧</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Unique Water 💧</a>
+      <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="order.html" class="nav-link">Order Water</a></li>
+        <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Payment Form -->
+  <section class="section" id="paymentSection">
+    <h1 class="section-title">Secure Card Payment</h1>
+    <p class="section-subtitle">Complete your payment using your debit/credit card. (Simulated Mode)</p>
+
+    <div class="order-container">
+      <!-- Card Form -->
+      <div style="background: var(--white); padding: 2rem; border-radius: var(--radius-md); border: 1px solid var(--border-color); box-shadow: var(--shadow-sm);">
+        <form id="paymentForm">
+          <div class="form-group">
+            <label class="form-label" for="cardName">Cardholder Name</label>
+            <input type="text" id="cardName" class="form-control" placeholder="John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="cardNumber">Card Number</label>
+            <input type="text" id="cardNumber" class="form-control" placeholder="1234 5678 9012 3456" required>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label class="form-label" for="cardExpiry">Expiry Date</label>
+              <input type="text" id="cardExpiry" class="form-control" placeholder="MM/YY" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cardCvv">CVV Code</label>
+              <input type="password" id="cardCvv" class="form-control" placeholder="123" maxlength="3" required>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+            Pay Now
+          </button>
+        </form>
+      </div>
+
+      <!-- Checkout Overview -->
+      <div>
+        <div class="summary-card">
+          <h3 style="margin-bottom: 1.25rem;">Payment Overview</h3>
+          
+          <div class="summary-row">
+            <span>Item</span>
+            <span id="payProductName">--</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="paySubtotal">--</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Delivery Fee</span>
+            <span id="payDeliveryFee">--</span>
+          </div>
+
+          <div class="summary-row total">
+            <span>Total Amount</span>
+            <span id="payTotal">--</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Success View -->
+  <section class="section" id="successSection" style="display: none;">
+    <div class="success-card">
+      <div class="success-icon">✓</div>
+      <h2 style="margin-bottom: 0.5rem;">Payment Successful!</h2>
+      <p style="color: var(--muted-text); margin-bottom: 2rem;">Thank you for choosing Unique Water 💧. Your order has been placed and our driver is preparing your delivery.</p>
+      <a href="index.html" class="btn btn-primary">Return to Homepage</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Unique Water 💧</h3>
+        <p>Providing pristine hydration services delivered directly to your door.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="order.html">Order Water</a></li>
+          <li><a href="dashboard.html">Admin Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>📞 +234 800 864 7839</p>
+        <p>✉️ support@uniquewater.com</p>
+        <p>📍 Port Harcourt, Nigeria</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Unique Water Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

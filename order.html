@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Water - Unique Water 💧</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Unique Water 💧</a>
+      <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About Us</a></li>
+        <li><a href="order.html" class="nav-link">Order Water</a></li>
+        <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        <li><a href="order.html" class="btn btn-primary">Order Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section">
+    <h1 class="section-title">Place Your Water Order</h1>
+    <p class="section-subtitle">Select your preferred packaging size and delivery address below.</p>
+
+    <form id="orderForm" class="order-container">
+      
+      <!-- Left Column: Product Selection Cards with Images -->
+      <div>
+        <h3 style="margin-bottom: 1rem;">1. Select Product</h3>
+        <div class="product-selector-grid">
+          
+          <!-- Sachet Water -->
+          <div class="product-card" data-product="sachet">
+            <div class="product-img-wrapper">
+             <img
+               src="images/water1.jpg"" alt="Sachet Water">
+            </div>
+            <div class="product-title">Sachet Water</div>
+            <div style="font-size: 0.8rem; color: var(--muted-text);">20 Pcs / Bag</div>
+            <div class="product-price">$3.00</div>
+          </div>
+
+          <!-- Bottle Water -->
+          <div class="product-card selected" data-product="bottle">
+            <div class="product-img-wrapper">
+              <img src="images/water6.jpg" alt="Bottle Water">
+            </div>
+            <div class="product-title">Bottle Water</div>
+            <div style="font-size: 0.8rem; color: var(--muted-text);">12 Pcs / Carton</div>
+            <div class="product-price">$5.00</div>
+          </div>
+
+          <!-- Premium Bottle Water -->
+          <div class="product-card" data-product="premium">
+            <div class="product-img-wrapper">
+              <img src="images/water8.jpg" alt="Premium Bottle Water">
+            </div>
+            <div class="product-title">Premium Bottle</div>
+            <div style="font-size: 0.8rem; color: var(--muted-text);">Alkaline Purified</div>
+            <div class="product-price">$8.00</div>
+          </div>
+
+          <!-- Unique Experience Water -->
+          <div class="product-card" data-product="experience">
+            <div class="product-img-wrapper">
+              <img src="images/water3.jpg" alt="Unique Experience Water">
+            </div>
+            <div class="product-title">Unique Experience</div>
+            <div style="font-size: 0.8rem; color: var(--muted-text);">Glass / Infused Minerals</div>
+            <div class="product-price">$15.00</div>
+          </div>
+
+        </div>
+
+        <h3 style="margin-bottom: 1rem;">2. Delivery Details</h3>
+        
+        <div class="form-group">
+          <label class="form-label" for="qtyInput">Quantity</label>
+          <input type="number" id="qtyInput" class="form-control" value="1" min="1" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="fullName">Full Name</label>
+          <input type="text" id="fullName" class="form-control" placeholder="John Doe" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Email Address</label>
+          <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="phone">Phone Number</label>
+          <input type="tel" id="phone" class="form-control" placeholder="+1 (555) 000-0000" required>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="address">Delivery Address</label>
+          <textarea id="address" class="form-control" rows="3" placeholder="Street name, landmark, city" required></textarea>
+        </div>
+      </div>
+
+      <!-- Right Column: Live Order Summary -->
+      <div>
+        <div class="summary-card">
+          <h3 style="margin-bottom: 1.25rem;">Order Summary</h3>
+          
+          <div class="summary-row">
+            <span>Product</span>
+            <span id="sumProduct">Bottle Water (12/Carton)</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Quantity</span>
+            <span id="sumQty">1</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="sumSubtotal">$5.00</span>
+          </div>
+
+          <div class="summary-row">
+            <span>Delivery Fee</span>
+            <span>$2.00</span>
+          </div>
+
+          <div class="summary-row total">
+            <span>Total Payable</span>
+            <span id="sumTotal">$7.00</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">
+            Proceed to Payment ➔
+          </button>
+        </div>
+      </div>
+
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Unique Water 💧</h3>
+        <p>Providing pristine hydration services delivered directly to your door.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="order.html">Order Water</a></li>
+          <li><a href="dashboard.html">Admin Dashboard</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <p>📞 +234 800 864 7839</p>
+        <p>✉️ support@uniquewater.com</p>
+        <p>📍 Port Harcourt, Nigeria</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Unique Water Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
